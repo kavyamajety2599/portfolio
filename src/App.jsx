@@ -283,7 +283,7 @@ export default function App() {
             <div className="mt-8 flex flex-wrap gap-3">
               <a
                 href="#projects"
-                className="focus-ring rounded-full bg-gradient-to-r from-teal-400 to-sky-400 px-5 py-2.5 font-mono text-[12px] font-medium tracking-wide text-white shadow-[0_8px_24px_rgba(56,189,210,0.35)] transition-transform hover:scale-[1.03]"
+                className="focus-ring rounded-full bg-teal-500 px-5 py-2.5 font-mono text-[12px] font-medium tracking-wide text-white shadow-sm transition-transform hover:scale-[1.03] hover:bg-teal-600"
               >
                 View projects
               </a>

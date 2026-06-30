@@ -24,3 +24,21 @@ export default {
   },
   plugins: [],
 }
+
+module.exports = {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  safelist: [
+    "bg-gradient-to-r",
+    "from-teal-400",
+    "to-sky-400",
+    "from-teal-400",
+    "shadow-[0_8px_24px_rgba(56,189,210,0.35)]",
+  ],
+  theme: {
+    extend: {},
+  },
+  plugins: [],
+}
